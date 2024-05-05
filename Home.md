@@ -1,0 +1,1 @@
+Welcome to the AlgoWizardry wiki! This is my personal side project for my Y1 summer where I want to publish a minimum viable product to test a prototype for a game to teach key computing concepts I have learnt in CS1231S and soon CS2040S. Here I will be documenting my journey to relearn game development and also apply the formal knowledge I gained at NUS
