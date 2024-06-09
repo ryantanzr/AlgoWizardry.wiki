@@ -19,3 +19,7 @@ An integration of NUnit library, which is an open-source unit testing library fo
 * Improved code quality: Catching bugs early before constructing a game scene
 * Confidence boost: By way of the created safety net
 * Faster development: Lesser time bug squashing
+
+### Unit Testing
+
+9th June (Unit testing): After spending some time plouging through bugs and eventually getting my minigame system to work, I've come to learn that unit testing really is as the name implies. To test the smallest units of code/behvaiors to ensure they behave as intended. Its like defining a new relation in discrete maths and establishing how its meant to be used. Testing whole systems as a whole is actually super painful and hard to do. I'll eventually get to profiling and integration testing and see how those work with the game. As a whole, I'm satisfied with the project's state at the moment.
